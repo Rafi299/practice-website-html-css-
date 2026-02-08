@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+/* ch2 */
+
+    .ch2 
+    {
+    font-size: 20px;
+    font-weight: 600;
+    background-color: transparent;
+    font-style: italic;
+    font-family: "Bitcount Single", system-ui;
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 2px 1px green;
+    line-height: 40px;
+}
+
+.ch2 .icon {
+    color: red;
+    text-shadow: none;
+    font-size: 50px;
+}
+#para1
+{
+    background-color: brown;
+    width: 100%;
+    padding: 20px;
+    border: 20px;
+    margin: 20px;
+}
+#para2
+{
+    background-color: green;
+    height: 100px;
+    width: 500px;
+    max-width: 500px;
+    padding: 20px;
+    border: 20px;
+    margin: 20px;
+    overflow: auto;
+}
+img
+{
+    opacity: 0.5;
+}
+img:hover
+{
+    opacity: 1;
+}
+header
+{
+    background-image: url("./image/alex-safareli-0wZMKm-Y0hw-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: aquamarine;
+}
